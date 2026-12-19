@@ -11,3 +11,120 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+
+/* TIA Classes Dropdown */
+
+.tia-classes-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.tia-classes-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: inherit;
+  font-weight: inherit;
+  cursor: pointer;
+  padding: 10px 0;
+}
+
+.tia-classes-link svg {
+  font-size: 13px;
+  transition: transform 0.3s ease;
+}
+
+.tia-classes-link svg.active {
+  transform: rotate(180deg);
+}
+
+.tia-classes-submenu {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  min-width: 220px;
+  background: #111111;
+  border: 1px solid rgba(232, 62, 171, 0.4);
+  border-radius: 8px;
+  padding: 8px;
+  z-index: 9999;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.25s ease;
+}
+
+.tia-classes-submenu.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.tia-classes-submenu a {
+  display: block;
+  padding: 13px 15px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  border-radius: 5px;
+  transition: all 0.2s ease;
+}
+
+.tia-classes-submenu a:hover {
+  background: rgba(232, 62, 171, 0.15);
+  color: #E83EAB;
+}
+
+/* Mobile Navigation */
+
+@media screen and (max-width: 768px) {
+
+  .tia-classes-wrapper {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+  }
+
+  .tia-classes-link {
+    width: 100%;
+    justify-content: flex-start;
+    text-align: left;
+    padding: 15px 0;
+    font-size: inherit;
+    color: #ffffff;
+    padding-left: 1rem;
+  }
+
+  .tia-classes-submenu {
+    position: static;
+    width: 100%;
+    min-width: unset;
+    background: #111111;
+    border: none;
+    border-left: 2px solid #E83EAB;
+    border-radius: 0;
+    margin: 5px 0 10px 12px;
+    padding: 0 0 0 12px;
+
+    display: none;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+
+  .tia-classes-submenu.show {
+    display: block;
+  }
+
+  .tia-classes-submenu a {
+    font-size: 16px;
+    padding: 12px 10px;
+  }
+}
