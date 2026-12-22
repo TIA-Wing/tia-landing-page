@@ -267,25 +267,24 @@ const Navbar = ({ scrollToSection, section15Ref, ref }) => {
             onClick={() => setIsOpen(!isOpen)}
             aria-expanded={isOpen}
           >
-            TIA Classes
+            Tia classes
             <FaChevronDown className={isOpen ? "active" : ""} />
           </button>
 
           <div className={`tia-classes-submenu ${isOpen ? "show" : ""}`}>
             <a
-              href="https://tiamoc.tiaedu.in/login"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              TIA MOC Login
-            </a>
-
-            <a
               href="https://tiabrain.tiaedu.in/login"
               target="_blank"
               rel="noopener noreferrer"
             >
-              TIA BRAIN Login
+              Tia Brain
+            </a>
+            <a
+              href="https://tiamoc.tiaedu.in/login"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Tia Moc
             </a>
           </div>
         </div>
